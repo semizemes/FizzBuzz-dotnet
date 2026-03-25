@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET test/build artifacts
+TestResults/
+artifacts/
+*.nupkg
+
+# NuGet packages folder (if used)
+packages/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
